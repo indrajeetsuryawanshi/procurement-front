@@ -10,7 +10,7 @@ function ChecklistAnswer({ orderId, token, onClose }) {
     const fetchChecklist = async () => {
       try {
         // First, fetch the order to get checklistId
-        const orderRes = await fetch(`http://localhost:4000/api/orders/${orderId}`, {
+        const orderRes = await fetch(`https://procurement-i48n.onrender.com/api/orders/${orderId}`, {
           headers: { 'Authorization': `Bearer ${token}` },
         });
         const orderData = await orderRes.json();
@@ -23,7 +23,7 @@ function ChecklistAnswer({ orderId, token, onClose }) {
           setLoading(false);
           return;
         }
-        const checklistRes = await fetch(`http://localhost:4000/api/checklists/${checklistId}`, {
+        const checklistRes = await fetch(`https://procurement-i48n.onrender.com/api/checklists/${checklistId}`, {
           headers: { 'Authorization': `Bearer ${token}` },
         });
         const checklistData = await checklistRes.json();
@@ -83,7 +83,7 @@ function ChecklistAnswer({ orderId, token, onClose }) {
     });
 
     try {
-      const response = await fetch(`http://localhost:4000/api/answers/${orderId}`, {
+      const response = await fetch(`https://procurement-i48n.onrender.com/api/answers/${orderId}`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,

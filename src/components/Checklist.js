@@ -37,7 +37,7 @@ function Checklist({ token, onClose }) {
           return rest;
         }
       });
-      const response = await fetch('http://localhost:4000/api/checklists/createchecklist', {
+      const response = await fetch('https://procurement-i48n.onrender.com/api/checklists/createchecklist', {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,

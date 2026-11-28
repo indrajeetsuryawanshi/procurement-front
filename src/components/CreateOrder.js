@@ -15,10 +15,10 @@ function CreateOrder({ token, onClose }) {
     const fetchData = async () => {
       try {
         const [usersRes, checklistsRes] = await Promise.all([
-          fetch('http://localhost:4000/api/users', {
+          fetch('https://procurement-i48n.onrender.com/api/users', {
             headers: { 'Authorization': `Bearer ${token}` },
           }),
-          fetch('http://localhost:4000/api/checklists', {
+          fetch('https://procurement-i48n.onrender.com/api/checklists', {
             headers: { 'Authorization': `Bearer ${token}` },
           }),
         ]);
@@ -37,7 +37,7 @@ function CreateOrder({ token, onClose }) {
     e.preventDefault();
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:4000/api/orders', {
+      const response = await fetch('https://procurement-i48n.onrender.com/api/orders', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

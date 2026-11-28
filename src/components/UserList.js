@@ -10,7 +10,7 @@ export default function UserList({ token }) {
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const response = await fetch('http://localhost:4000/api/auth/users', {
+        const response = await fetch('https://procurement-i48n.onrender.com/api/auth/users', {
           headers: {
             'Authorization': `Bearer ${token}`,
           },
@@ -113,7 +113,7 @@ export default function UserList({ token }) {
             // Refetch users
             const fetchUsers = async () => {
               try {
-                const response = await fetch('http://localhost:4000/api/auth/users', {
+                const response = await fetch('https://procurement-i48n.onrender.com/api/auth/users', {
                   headers: {
                     'Authorization': `Bearer ${token}`,
                   },

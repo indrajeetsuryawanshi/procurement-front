@@ -21,7 +21,7 @@ function ShowOrderList({ token }) {
   useEffect(() => {
     const fetchOrders = async () => {
       try {
-        const response = await fetch('http://localhost:4000/api/orders/getorder', {
+        const response = await fetch('https://procurement-i48n.onrender.com/api/orders/getorder', {
           headers: {
             'Authorization': `Bearer ${token}`,
           },
@@ -52,7 +52,7 @@ function ShowOrderList({ token }) {
   const handleDelete = async (id) => {
     if (!window.confirm('Are you sure you want to delete this order?')) return;
     try {
-      const response = await fetch(`http://localhost:4000/api/orders/${id}`, {
+      const response = await fetch(`https://procurement-i48n.onrender.com/api/orders/${id}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -72,7 +72,7 @@ function ShowOrderList({ token }) {
 
   const handleUpdate = async () => {
     try {
-      const response = await fetch(`http://localhost:4000/api/orders/${editingOrder.id}`, {
+      const response = await fetch(`https://procurement-i48n.onrender.com/api/orders/${editingOrder.id}`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

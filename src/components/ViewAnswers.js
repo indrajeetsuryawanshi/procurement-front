@@ -8,7 +8,7 @@ function ViewAnswers({ orderId, token, onClose }) {
   useEffect(() => {
     const fetchAnswers = async () => {
       try {
-        const response = await fetch(`http://localhost:4000/api/answers/${orderId}`, {
+        const response = await fetch(`https://procurement-i48n.onrender.com/api/answers/${orderId}`, {
           headers: { 'Authorization': `Bearer ${token}` },
         });
         const data = await response.json();

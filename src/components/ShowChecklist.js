@@ -13,7 +13,7 @@ function ShowChecklist({ token }) {
   useEffect(() => {
     const fetchChecklists = async () => {
       try {
-        const response = await fetch('http://localhost:4000/api/checklists', {
+        const response = await fetch('https://procurement-i48n.onrender.com/api/checklists', {
           headers: {
             'Authorization': `Bearer ${token}`,
           },
